@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="NexoraERP.API/NexoraERP.API.csproj" />
+  <Project Path="NexoraERP.Application/NexoraERP.Application.csproj" />
+  <Project Path="NexoraERP.Desktop/NexoraERP.Desktop.csproj" />
+  <Project Path="NexoraERP.Domain/NexoraERP.Domain.csproj" />
+  <Project Path="NexoraERP.Infrastructure/NexoraERP.Infrastructure.csproj" />
+</Solution>

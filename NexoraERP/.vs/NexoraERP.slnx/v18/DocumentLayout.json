@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\NexoraERP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|d:\\project\\nexoraerp\\nexoraerp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|solutionrelative:nexoraerp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.API\\appsettings.json",
+              "RelativeDocumentMoniker": "NexoraERP.API\\appsettings.json",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.API\\appsettings.json",
+              "RelativeToolTip": "NexoraERP.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-25T06:32:08.635Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

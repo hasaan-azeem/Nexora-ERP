@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\NexoraERP.API\\Controllers",
+    "\\NexoraERP.Application",
+    "\\NexoraERP.Application\\Interfaces",
+    "\\NexoraERP.Application\\Services",
+    "\\NexoraERP.Infrastructure\\Configurations",
+    "\\NexoraERP.Infrastructure\\Repositories"
+  ],
+  "SelectedNode": "\\NexoraERP.Application\\Services\\SaleReturnService.cs",
+  "PreviewInSolutionExplorer": false
+}

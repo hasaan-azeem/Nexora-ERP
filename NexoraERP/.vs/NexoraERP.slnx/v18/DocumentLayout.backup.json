@@ -1,0 +1,794 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\NexoraERP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|d:\\project\\nexoraerp\\nexoraerp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|solutionrelative:nexoraerp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\unitconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\unitconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\migrations\\nexoradbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\migrations\\nexoradbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\migrations\\20261124194429_makeproductbarcodeoptional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\migrations\\20261124194429_makeproductbarcodeoptional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|d:\\project\\nexoraerp\\nexoraerp.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|solutionrelative:nexoraerp.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\dtos\\updateproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\dtos\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\dtos\\createproductdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{278DA448-712E-0CCC-6C0A-11A834A3FB58}|NexoraERP.Domain\\NexoraERP.Domain.csproj|d:\\project\\nexoraerp\\nexoraerp.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{278DA448-712E-0CCC-6C0A-11A834A3FB58}|NexoraERP.Domain\\NexoraERP.Domain.csproj|solutionrelative:nexoraerp.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\data\\nexoradbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\data\\nexoradbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\customertransactionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\customertransactionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\suppliertransactionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\suppliertransactionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\supplierconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\supplierconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\purchasepaymentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\purchasepaymentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\purchaseitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\purchaseitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\purchaseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\purchaseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\inventorytransactionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\inventorytransactionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\salepaymentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\salepaymentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\saleitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\saleitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\saleconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\saleconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\salereturnitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\salereturnitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\salereturnconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\salereturnconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\repositories\\salereturnrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\repositories\\salereturnrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|d:\\project\\nexoraerp\\nexoraerp.api\\controllers\\salereturnscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|solutionrelative:nexoraerp.api\\controllers\\salereturnscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\services\\salereturnservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\services\\salereturnservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\services\\saleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\services\\saleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|d:\\project\\nexoraerp\\nexoraerp.api\\controllers\\customertransactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|solutionrelative:nexoraerp.api\\controllers\\customertransactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|d:\\project\\nexoraerp\\nexoraerp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|solutionrelative:nexoraerp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\repositories\\customertransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\repositories\\customertransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\services\\customertransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\services\\customertransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\interfaces\\icustomertransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\interfaces\\icustomertransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\interfaces\\icustomertransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\interfaces\\icustomertransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\dtos\\customertransactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\dtos\\customertransactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{278DA448-712E-0CCC-6C0A-11A834A3FB58}|NexoraERP.Domain\\NexoraERP.Domain.csproj|d:\\project\\nexoraerp\\nexoraerp.domain\\entities\\customertransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{278DA448-712E-0CCC-6C0A-11A834A3FB58}|NexoraERP.Domain\\NexoraERP.Domain.csproj|solutionrelative:nexoraerp.domain\\entities\\customertransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|d:\\project\\nexoraerp\\nexoraerp.application\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE324099-76A4-9753-45BB-3F060710B3CA}|NexoraERP.Application\\NexoraERP.Application.csproj|solutionrelative:nexoraerp.application\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|d:\\project\\nexoraerp\\nexoraerp.api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61C37B9A-0F9F-38D5-A430-C205C355110E}|NexoraERP.API\\NexoraERP.API.csproj|solutionrelative:nexoraerp.api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|d:\\project\\nexoraerp\\nexoraerp.infrastructure\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAD31F8E-79A0-E8C7-08EB-FA96F034BCCB}|NexoraERP.Infrastructure\\NexoraERP.Infrastructure.csproj|solutionrelative:nexoraerp.infrastructure\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.API\\appsettings.json",
+              "RelativeDocumentMoniker": "NexoraERP.API\\appsettings.json",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.API\\appsettings.json",
+              "RelativeToolTip": "NexoraERP.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-25T06:32:08.635Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\UnitConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\UnitConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\UnitConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\UnitConfiguration.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAiwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T05:20:56.196Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NexoraDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Migrations\\NexoraDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Migrations\\NexoraDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Migrations\\NexoraDbContextModelSnapshot.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Migrations\\NexoraDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAGsEAAAAAAAAAAAwwIcEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T19:46:34.887Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20261124194429_MakeProductBarcodeOptional.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Migrations\\20261124194429_MakeProductBarcodeOptional.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Migrations\\20261124194429_MakeProductBarcodeOptional.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Migrations\\20261124194429_MakeProductBarcodeOptional.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Migrations\\20261124194429_MakeProductBarcodeOptional.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAAAwwC4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T19:44:30.544Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "NexoraERP.Application\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:33:22Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAkwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:32:45.901Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "NexoraERP.API\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "NexoraERP.API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAwwIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:30:34.633Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\DTOs\\ProductDto.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "NexoraERP.Application\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA/wC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:26:20.649Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateProductDto.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\DTOs\\UpdateProductDto.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\DTOs\\UpdateProductDto.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\DTOs\\UpdateProductDto.cs",
+              "RelativeToolTip": "NexoraERP.Application\\DTOs\\UpdateProductDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAA/wB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:24:17.652Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateProductDto.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\DTOs\\CreateProductDto.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\DTOs\\CreateProductDto.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\DTOs\\CreateProductDto.cs",
+              "RelativeToolTip": "NexoraERP.Application\\DTOs\\CreateProductDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:23:19.28Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\Services\\ProductService.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "NexoraERP.Application\\Services\\ProductService.cs",
+              "ViewState": "AgIAADoCAAAAAAAAAAAwwFYCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:08:03.685Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Domain\\Entities\\Product.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "NexoraERP.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:03:18.109Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\ProductConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\ProductConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\ProductConfiguration.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAwwFMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:02:46.005Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NexoraDbContext.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Data\\NexoraDbContext.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Data\\NexoraDbContext.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Data\\NexoraDbContext.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Data\\NexoraDbContext.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA/wDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:01:24.514Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomerTransactionConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\CustomerTransactionConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\CustomerTransactionConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\CustomerTransactionConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\CustomerTransactionConfiguration.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T18:00:52.746Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SupplierTransactionConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SupplierTransactionConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\SupplierTransactionConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SupplierTransactionConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\SupplierTransactionConfiguration.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:58:45.077Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SupplierConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SupplierConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\SupplierConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SupplierConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\SupplierConfiguration.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:56:46.877Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PurchasePaymentConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\PurchasePaymentConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\PurchasePaymentConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\PurchasePaymentConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\PurchasePaymentConfiguration.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:55:40.09Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PurchaseItemConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\PurchaseItemConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\PurchaseItemConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\PurchaseItemConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\PurchaseItemConfiguration.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:54:24.06Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PurchaseConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\PurchaseConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\PurchaseConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\PurchaseConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\PurchaseConfiguration.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:53:51.031Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "InventoryTransactionConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\InventoryTransactionConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\InventoryTransactionConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\InventoryTransactionConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\InventoryTransactionConfiguration.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:52:00.284Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SalePaymentConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SalePaymentConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\SalePaymentConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SalePaymentConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\SalePaymentConfiguration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:22:18.02Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SaleItemConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SaleItemConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\SaleItemConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SaleItemConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\SaleItemConfiguration.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:11:39.674Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SaleConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SaleConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\SaleConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SaleConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\SaleConfiguration.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAowE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:10:57.646Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SaleReturnItemConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SaleReturnItemConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\SaleReturnItemConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SaleReturnItemConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\SaleReturnItemConfiguration.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:08:51.515Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SaleReturnConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SaleReturnConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\SaleReturnConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\SaleReturnConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\SaleReturnConfiguration.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:05:14.031Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SaleReturnRepository.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Repositories\\SaleReturnRepository.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Repositories\\SaleReturnRepository.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Repositories\\SaleReturnRepository.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Repositories\\SaleReturnRepository.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T17:00:31.631Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SaleReturnsController.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.API\\Controllers\\SaleReturnsController.cs",
+              "RelativeDocumentMoniker": "NexoraERP.API\\Controllers\\SaleReturnsController.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.API\\Controllers\\SaleReturnsController.cs",
+              "RelativeToolTip": "NexoraERP.API\\Controllers\\SaleReturnsController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAgwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:01:05.753Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SaleReturnService.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Services\\SaleReturnService.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\Services\\SaleReturnService.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Services\\SaleReturnService.cs",
+              "RelativeToolTip": "NexoraERP.Application\\Services\\SaleReturnService.cs",
+              "ViewState": "AgIAAH0CAAAAAAAAAAAowJwCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T14:52:02.577Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SaleService.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Services\\SaleService.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\Services\\SaleService.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Services\\SaleService.cs",
+              "RelativeToolTip": "NexoraERP.Application\\Services\\SaleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPYBAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T13:49:12.7Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CustomerConfiguration.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\CustomerConfiguration.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Configurations\\CustomerConfiguration.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Configurations\\CustomerConfiguration.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Configurations\\CustomerConfiguration.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T13:44:50.489Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CustomerTransactionsController.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.API\\Controllers\\CustomerTransactionsController.cs",
+              "RelativeDocumentMoniker": "NexoraERP.API\\Controllers\\CustomerTransactionsController.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.API\\Controllers\\CustomerTransactionsController.cs",
+              "RelativeToolTip": "NexoraERP.API\\Controllers\\CustomerTransactionsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA7wDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T13:42:48.88Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.API\\Program.cs",
+              "RelativeDocumentMoniker": "NexoraERP.API\\Program.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.API\\Program.cs",
+              "RelativeToolTip": "NexoraERP.API\\Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAowFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T13:40:34.122Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CustomerTransactionRepository.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Repositories\\CustomerTransactionRepository.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Repositories\\CustomerTransactionRepository.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Repositories\\CustomerTransactionRepository.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Repositories\\CustomerTransactionRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T13:37:56.945Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CustomerTransactionService.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Services\\CustomerTransactionService.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\Services\\CustomerTransactionService.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Services\\CustomerTransactionService.cs",
+              "RelativeToolTip": "NexoraERP.Application\\Services\\CustomerTransactionService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAowEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T13:26:19.931Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ICustomerTransactionService.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Interfaces\\ICustomerTransactionService.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\Interfaces\\ICustomerTransactionService.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Interfaces\\ICustomerTransactionService.cs",
+              "RelativeToolTip": "NexoraERP.Application\\Interfaces\\ICustomerTransactionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T13:23:58.686Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CustomerTransactionDto.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\DTOs\\CustomerTransactionDto.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\DTOs\\CustomerTransactionDto.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\DTOs\\CustomerTransactionDto.cs",
+              "RelativeToolTip": "NexoraERP.Application\\DTOs\\CustomerTransactionDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T13:17:41.323Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ICustomerTransactionRepository.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Interfaces\\ICustomerTransactionRepository.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\Interfaces\\ICustomerTransactionRepository.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Interfaces\\ICustomerTransactionRepository.cs",
+              "RelativeToolTip": "NexoraERP.Application\\Interfaces\\ICustomerTransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T13:13:59.483Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CustomerTransaction.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Domain\\Entities\\CustomerTransaction.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Domain\\Entities\\CustomerTransaction.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Domain\\Entities\\CustomerTransaction.cs",
+              "RelativeToolTip": "NexoraERP.Domain\\Entities\\CustomerTransaction.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T13:10:57.975Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\DTOs\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\DTOs\\CustomerDto.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\DTOs\\CustomerDto.cs",
+              "RelativeToolTip": "NexoraERP.Application\\DTOs\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T12:26:52.65Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Interfaces\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Application\\Interfaces\\ICustomerService.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Application\\Interfaces\\ICustomerService.cs",
+              "RelativeToolTip": "NexoraERP.Application\\Interfaces\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T12:26:39.23Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.API\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "NexoraERP.API\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.API\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "NexoraERP.API\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAowG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T12:25:42.245Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "NexoraERP.Infrastructure\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "D:\\Project\\NexoraERP\\NexoraERP.Infrastructure\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "NexoraERP.Infrastructure\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAA7wFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T12:18:18.619Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
